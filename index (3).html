@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiffin Station | Homemade Food in Uttam Nagar</title>
+  <meta name="description" content="Fresh homemade breakfast, lunch, dinner and main course in Uttam Nagar, New Delhi. Order from Tiffin Station on WhatsApp.">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #29221d; background: #fffaf4; line-height: 1.6; }
+    header { background: #5b2525; color: white; padding: 16px 6%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    header h2 { margin: 0; font-size: 25px; }
+    nav a { color: white; text-decoration: none; margin-left: 18px; }
+    .hero { padding: 55px 6%; display: grid; grid-template-columns: 1.1fr .9fr; gap: 35px; align-items: center; background: #f5e8d9; }
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; margin: 0 0 15px; color: #5b2525; }
+    .hero p { font-size: 18px; max-width: 580px; }
+    .hero img { width: 100%; max-height: 380px; object-fit: cover; border-radius: 14px; }
+    .btn { display: inline-block; background: #5b2525; color: white; padding: 11px 20px; border-radius: 6px; text-decoration: none; margin-top: 10px; }
+    section { padding: 42px 6%; }
+    h2.section-title { text-align: center; color: #5b2525; font-size: 30px; margin: 0 0 25px; }
+    .menu-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 1000px; margin: auto; }
+    .menu-card { background: white; border: 1px solid #eadbca; border-radius: 12px; padding: 16px; }
+    .menu-card img { width: 100%; height: 190px; object-fit: cover; border-radius: 8px; }
+    .menu-card h3 { color: #5b2525; font-size: 23px; margin: 12px 0 4px; }
+    .price { color: #9b5a13; font-weight: bold; font-size: 20px; float: right; }
+    .menu-card p { margin: 8px 0; }
+    .contact { background: #f5e8d9; text-align: center; }
+    .contact p { margin: 7px 0; }
+    footer { background: #5b2525; color: white; text-align: center; padding: 18px; }
+    @media (max-width: 700px) {
+      header { justify-content: center; text-align: center; }
+      nav a { margin: 0 8px; }
+      .hero { grid-template-columns: 1fr; padding: 38px 6%; }
+      .menu-grid { grid-template-columns: 1fr; }
+      .menu-card img { height: 210px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Tiffin Station</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div>
+        <h1>Homemade Food, Just Like Home!</h1>
+        <p>Fresh and tasty homemade meals for your everyday breakfast, lunch and dinner.</p>
+        <p><strong>Serving Uttam Nagar, New Delhi</strong></p>
+        <a class="btn" href="https://wa.me/919278009524?text=Hello%20Tiffin%20Station%2C%20I%20want%20to%20place%20an%20order.">Order on WhatsApp</a>
+      </div>
+      <img src="images/hero.jpg" alt="Homemade food from Tiffin Station">
+    </div>
+
+    <section id="menu">
+      <h2 class="section-title">Our Menu</h2>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="images/poha.jpg" alt="Breakfast">
+          <h3>Breakfast <span class="price">₹100</span></h3>
+          <p>Poha, aloo paratha, gobhi paratha, onion paratha, plain paratha or aloo sandwich.</p>
+          <a class="btn" href="https://wa.me/919278009524?text=Hello%20Tiffin%20Station%2C%20I%20want%20to%20order%20Breakfast.">Order Breakfast</a>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/lunch.jpg" alt="Lunch thali">
+          <h3>Lunch <span class="price">₹100</span></h3>
+          <p>4 rotis, rice, 1 gravy sabji, 1 dry sabji, dahi, chutney and salad.</p>
+          <a class="btn" href="https://wa.me/919278009524?text=Hello%20Tiffin%20Station%2C%20I%20want%20to%20order%20Lunch.">Order Lunch</a>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/dinner.jpg" alt="Dinner thali">
+          <h3>Dinner <span class="price">₹100</span></h3>
+          <p>4 rotis, rice, 1 gravy sabji or dal, 1 dry sabji, chutney and salad.</p>
+          <a class="btn" href="https://wa.me/919278009524?text=Hello%20Tiffin%20Station%2C%20I%20want%20to%20order%20Dinner.">Order Dinner</a>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/rice.jpg" alt="Main course meal">
+          <h3>Main Course <span class="price">₹80</span></h3>
+          <p>1 dry sabji, 1 gravy sabji, rice, salad and 4 rotis.</p>
+          <a class="btn" href="https://wa.me/919278009524?text=Hello%20Tiffin%20Station%2C%20I%20want%20to%20order%20Main%20Course.">Order Main Course</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <p><strong>Tiffin Station</strong></p>
+      <p>Uttam Nagar, New Delhi</p>
+      <p>Calling: <a href="tel:+919315017314">9315017314</a></p>
+      <p>WhatsApp: <a href="https://wa.me/919278009524">9278009524</a></p>
+      <a class="btn" href="https://wa.me/919278009524?text=Hello%20Tiffin%20Station%2C%20please%20share%20the%20details.">Message on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Tiffin Station | Taste of Home, Delivered with Care!</footer>
+</body>
+</html>
